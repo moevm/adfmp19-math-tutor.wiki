@@ -23,8 +23,8 @@
 
 Упрощения последовательности действий не требуется.
 
-##Аналог 
-приложение Super Scholar по ссылке: https://play.google.com/store/apps/details?id=com.my.artem.superschoolquest
+## Аналог 
+Приложение Super Scholar по ссылке: https://play.google.com/store/apps/details?id=com.my.artem.superschoolquest
 
 Сценарии использования в этом приложении, похожие на сценарии использования в разрабатываемом приложении:
 1. Самостоятельная практика по математике (теория и тест). Аналогичен UC-2 "Обучение".
